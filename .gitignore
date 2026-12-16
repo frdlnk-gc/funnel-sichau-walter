@@ -1,0 +1,13 @@
+roh/
+raw/
+creatives-out/
+bilder/
+img/*-hd.jpg
+img/foto-hd-*
+vorlagen*.json
+*-creative.json
+*-creatives.json
+copies*.json
+Icon
+Icon?
+.DS_Store

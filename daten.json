@@ -1,0 +1,113 @@
+{
+ "firma": "Sichau & Walter Architekten",
+ "firma_genitiv": "von Sichau & Walter Architekten",
+ "stelle": "Projektleitung Architektur (m/w/d)",
+ "ort": "Fulda",
+ "plz": "36037",
+ "branche": "hochbau",
+ "arbeitsbereich": "Architektur",
+ "stelle_id": 1557,
+ "farbe_primary": "#2E3133",
+ "farbe_secondary": "#5E7D5B",
+ "region_badge": "Fulda & Umgebung",
+ "benefit_top": "Kurzer Freitag & flexible Arbeitszeiten",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Kurzer Freitag & flexible Arbeitszeiten",
+  "Weihnachtsgeld & Jahresprämie",
+  "Betriebliche Altersvorsorge & vermögenswirksame Leistungen",
+  "Jobrad-Leasing & Firmenhandy",
+  "Kostenübernahme für berufliche Zertifizierungen & interne Karrierechancen",
+  "Hilfe bei der Wohnungssuche",
+  "Flache Hierarchien, strukturierte Abläufe & freundliches Arbeitsklima",
+  "Betriebsausflüge, Mitarbeiter-Events, regelmäßige Firmenfeiern & Getränke-Flatrate"
+ ],
+ "aufgaben": [
+  "Du steuerst außergewöhnliche Bauvorhaben, oft im Kunst-, Kultur-, Sakral- und Bildungsbereich – von der ersten Skizze bis zum letzten Schliff",
+  "Du verantwortest Entwurfs-, Genehmigungs- und Ausführungsplanung sowie Kosten- und Terminplanung, Controlling und Dokumentation",
+  "Du leitest kleine Teams, organisierst die Zusammenarbeit und führst die JourFixe – auch über Ausschreibung, Vergabe und Bauleitung hinweg",
+  "Du betreust Bauherren und stimmst dich mit Fachplanern, Gutachtern, Ämtern, Behörden und Vertretern von Stadt und Land ab"
+ ],
+ "anforderung": "Du hast einen Hochschulabschluss in Architektur und 3 Jahre Berufserfahrung, Interesse an Projekt- und Teamleitung, verhandlungssichere Deutschkenntnisse und ein sicheres Auftreten. Du arbeitest mit Office, MS Project, CAD und AVA und hast den Führerschein Klasse B.",
+ "fachrichtungen_frage": "Was ist dein fachlicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Architektur",
+   "icon": "📐",
+   "qualifikationen": [
+    {
+     "label": "Master / Diplom",
+     "icon": "🎓"
+    },
+    {
+     "label": "Bachelor",
+     "icon": "📘"
+    },
+    {
+     "label": "Studium noch nicht abgeschlossen",
+     "icon": "✏️"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Studium in anderem Fach",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung / Techniker",
+     "icon": "📐"
+    },
+    {
+     "label": "Mehrjährige Praxis ohne Abschluss",
+     "icon": "💪"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1989",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "25",
+    "label": "Architektinnen & Architekten"
+   }
+  ],
+  "text": "1989 von Peter Sichau und Hartmut Walter gegründet, bearbeitet das Büro seit über 30 Jahren Aufgaben in der Denkmalpflege sowie im Kultur-, Bildungs- und Wohnungsbau. Das junge Team legt großen Wert darauf, dass jedes Teammitglied seine eigenen Potenziale entdecken und ausbauen kann – und der Austausch untereinander und der Spaß kommen nie zu kurz."
+ },
+ "kunde_tab": "146 Sichau Walter",
+ "quelle": "https://sichau-walter.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-rundsaal.jpg",
+ "bilder": [
+  "img/f02-team-ausflug.jpg",
+  "img/f04-hochschulbau.jpg",
+  "img/f05-hoersaal.jpg",
+  "img/f06-dachstuhl-holz.jpg",
+  "img/f11-treppenhaus.jpg",
+  "img/f10-gewoelbe.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Fulda (36037)"
+ },
+ "meta_geo": [
+  "Leipziger Str. 10, 36037 Fulda"
+ ]
+}
