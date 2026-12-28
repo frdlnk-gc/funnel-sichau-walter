@@ -362,7 +362,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 34px;t
       <li>Kostenübernahme für berufliche Zertifizierungen &amp; interne Karrierechancen</li>
       <li>Hilfe bei der Wohnungssuche</li>
       <li>Flache Hierarchien, strukturierte Abläufe &amp; freundliches Arbeitsklima</li>
-      <li>Betriebsausflüge, Mitarbeiter-Events, regelmäßige Firmenfeiern &amp; Getränke-Flatrate</li>
+      <li>Betriebsausflüge, Team-Events, regelmäßige Firmenfeiern &amp; Getränke-Flatrate</li>
     </ul>
   </div>
 </section>
@@ -608,9 +608,9 @@ var CFG = {"webhook": "https://hook.eu1.make.com/qbgtbw4765qldxs6k603mznvra7ml7s
 var MULTI_CONSENT_TEXT = "Ja, GreenCareers darf mein Profil passenden Betrieben in meiner Nähe vorstellen und mir passende Stellen & Karriere-Tipps per E-Mail schicken. | Details: Wir stellen dein Profil nur geprüften Betrieben in deiner Region vor – dein aktueller Arbeitgeber erfährt nichts. Per E-Mail bekommst du passende Stellenangebote und alle 2–4 Wochen Karriere-Tipps. Abmelden geht in jeder Mail mit einem Klick. Verantwortlich: GreenCareers GmbH · Datenschutzerklärung: https://www.green-careers.de/datenschutz";
 function gcMultiMore(b){var d=b.nextElementSibling,o=d.hasAttribute('hidden');if(o){d.removeAttribute('hidden')}else{d.setAttribute('hidden','')}b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Weniger anzeigen ▴':'Mehr dazu ▾';}
 var MULTI_CONSENT_VERSION = '2026-09-07';
-var FACHRICHTUNGEN = [{"label": "Architektur", "icon": "📐", "qualifikationen": [{"label": "Master / Diplom", "icon": "🎓"}, {"label": "Bachelor", "icon": "📘"}, {"label": "Studium noch nicht abgeschlossen", "icon": "✏️"}]}, {"label": "Anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Studium in anderem Fach", "icon": "🎓"}, {"label": "Ausbildung / Techniker", "icon": "📐"}, {"label": "Mehrjährige Praxis ohne Abschluss", "icon": "💪"}]}];
+var FACHRICHTUNGEN = [{"label": "Architektur", "icon": "📐", "qualifikationen": [{"label": "Master / Diplom", "icon": "🎓"}, {"label": "Bachelor", "icon": "📘"}, {"label": "Studium noch nicht abgeschlossen", "icon": "✏️"}]}, {"label": "Anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Studium in anderem Fach", "icon": "🎓"}, {"label": "Ausbildung / Techniker", "icon": "📐", "anzeige": "Ausbildung / Techniker (m/w/d)"}, {"label": "Mehrjährige Praxis ohne Abschluss", "icon": "💪"}]}];
 var STELLEN = [];   /* >1 Eintrag = kombinierte Kampagne: Stellen-Auswahl als Frage 1 */
-var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄"}];
+var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅", "anzeige": "Meister / Techniker (m/w/d)"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄", "anzeige": "Quereinsteiger (m/w/d)"}];
 var FUEHRERSCHEIN = [{"label": "Ja, Klasse B", "icon": "🚗"}, {"label": "Nein", "icon": "❌"}];
 var ZUSATZ = {"verfuegbarkeit": [{"label": "Sofort", "icon": "⚡"}, {"label": "Innerhalb von 4 Wochen", "icon": "📅"}, {"label": "In 1–3 Monaten", "icon": "🗓️"}, {"label": "Muss ich klären", "icon": "🤔"}], "situation": [{"label": "In Festanstellung", "icon": "💼"}, {"label": "Arbeitssuchend", "icon": "🔍"}, {"label": "In Ausbildung / Umschulung", "icon": "🎓"}, {"label": "Selbstständig", "icon": "🛠️"}]};
 
@@ -771,7 +771,7 @@ function renderOptions(boxId, list, field){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="check"></span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
@@ -804,7 +804,7 @@ function renderQualiFor(fachLabel){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="arr">→</span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });

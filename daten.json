@@ -20,7 +20,7 @@
   "Kostenübernahme für berufliche Zertifizierungen & interne Karrierechancen",
   "Hilfe bei der Wohnungssuche",
   "Flache Hierarchien, strukturierte Abläufe & freundliches Arbeitsklima",
-  "Betriebsausflüge, Mitarbeiter-Events, regelmäßige Firmenfeiern & Getränke-Flatrate"
+  "Betriebsausflüge, Team-Events, regelmäßige Firmenfeiern & Getränke-Flatrate"
  ],
  "aufgaben": [
   "Du steuerst außergewöhnliche Bauvorhaben, oft im Kunst-, Kultur-, Sakral- und Bildungsbereich – von der ersten Skizze bis zum letzten Schliff",
@@ -59,7 +59,8 @@
     },
     {
      "label": "Ausbildung / Techniker",
-     "icon": "📐"
+     "icon": "📐",
+     "anzeige": "Ausbildung / Techniker (m/w/d)"
     },
     {
      "label": "Mehrjährige Praxis ohne Abschluss",
